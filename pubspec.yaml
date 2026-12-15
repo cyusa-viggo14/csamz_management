@@ -10,15 +10,35 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.8
+
+  # ── HTTP / REST API to PHP/MySQL ──
   dio: ^5.4.3+1
+
+  # ── SPA Routing ──
   go_router: ^14.2.0
+
+  # ── Data Models & JSON (DB row <-> Dart object) ──
   equatable: ^2.0.5
+  json_annotation: ^4.9.0
+
+  # ── Local persistence (token / offline cache) ──
+  shared_preferences: ^2.3.2
+
+  # ── Dependency Injection & Logging ──
+  get_it: ^7.7.0
   logger: ^2.2.0
+
+  # ── Date formatting for DB timestamps ──
+  intl: ^0.19.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^4.0.0
+
+  # ── Code generation for DB models (optional) ──
+  build_runner: ^2.4.12
+  json_serializable: ^6.8.0
 
 flutter:
   uses-material-design: true
